@@ -77,6 +77,6 @@ Through this project, I practiced:
 
 ---
 
-**Author:** Your Name
+**Author:** Alisher670
 
 **Status:** In Development
